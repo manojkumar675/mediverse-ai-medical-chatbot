@@ -1,0 +1,106 @@
+{
+  "conditions": [
+    {
+      "name": "Common Cold",
+      "description": "A viral infection of the upper respiratory tract. Usually harmless and resolves within 7-10 days.",
+      "symptoms": ["runny nose", "sneezing", "sore throat", "cough", "congestion", "mild headache", "mild body aches", "low grade fever"],
+      "severity": "low"
+    },
+    {
+      "name": "Influenza (Flu)",
+      "description": "A contagious respiratory illness caused by influenza viruses. More severe than a common cold.",
+      "symptoms": ["high fever", "severe body aches", "chills", "fatigue", "headache", "cough", "sore throat", "runny nose", "vomiting", "diarrhea"],
+      "severity": "medium"
+    },
+    {
+      "name": "COVID-19",
+      "description": "Respiratory illness caused by SARS-CoV-2 coronavirus. Severity ranges from mild to critical.",
+      "symptoms": ["fever", "cough", "shortness of breath", "fatigue", "loss of taste", "loss of smell", "body aches", "headache", "sore throat", "congestion", "diarrhea"],
+      "severity": "high"
+    },
+    {
+      "name": "Migraine",
+      "description": "A neurological condition characterized by intense, debilitating headaches, often with other symptoms.",
+      "symptoms": ["severe headache", "nausea", "vomiting", "sensitivity to light", "sensitivity to sound", "visual disturbances", "throbbing pain", "dizziness"],
+      "severity": "medium"
+    },
+    {
+      "name": "Type 2 Diabetes",
+      "description": "A chronic condition affecting how the body processes blood sugar (glucose).",
+      "symptoms": ["increased thirst", "frequent urination", "increased hunger", "fatigue", "blurred vision", "slow healing wounds", "numbness in hands", "numbness in feet", "weight loss"],
+      "severity": "high"
+    },
+    {
+      "name": "Hypertension",
+      "description": "Persistently elevated blood pressure that can lead to heart disease and stroke.",
+      "symptoms": ["headache", "shortness of breath", "nosebleeds", "dizziness", "chest pain", "visual changes", "blood in urine"],
+      "severity": "high"
+    },
+    {
+      "name": "Gastritis",
+      "description": "Inflammation of the stomach lining, which can cause digestive discomfort.",
+      "symptoms": ["stomach pain", "nausea", "vomiting", "bloating", "indigestion", "loss of appetite", "burning sensation in stomach", "hiccups"],
+      "severity": "medium"
+    },
+    {
+      "name": "Urinary Tract Infection",
+      "description": "An infection in any part of the urinary system, most commonly in the bladder and urethra.",
+      "symptoms": ["burning urination", "frequent urination", "cloudy urine", "strong urine odor", "pelvic pain", "blood in urine", "urgency to urinate"],
+      "severity": "medium"
+    },
+    {
+      "name": "Allergic Reaction",
+      "description": "An immune system response to a foreign substance that isn't typically harmful.",
+      "symptoms": ["sneezing", "itchy eyes", "runny nose", "skin rash", "hives", "swelling", "watery eyes", "itchy throat"],
+      "severity": "medium"
+    },
+    {
+      "name": "Pneumonia",
+      "description": "An infection that inflames the air sacs in one or both lungs, which may fill with fluid.",
+      "symptoms": ["chest pain", "cough", "fever", "chills", "shortness of breath", "fatigue", "nausea", "vomiting", "rapid breathing", "confusion"],
+      "severity": "high"
+    },
+    {
+      "name": "Anemia",
+      "description": "A condition where you lack enough healthy red blood cells to carry adequate oxygen to tissues.",
+      "symptoms": ["fatigue", "weakness", "pale skin", "shortness of breath", "dizziness", "cold hands", "cold feet", "headache", "irregular heartbeat", "chest pain"],
+      "severity": "medium"
+    },
+    {
+      "name": "Dengue Fever",
+      "description": "A mosquito-borne viral disease common in tropical and subtropical regions.",
+      "symptoms": ["high fever", "severe headache", "pain behind eyes", "joint pain", "muscle pain", "skin rash", "nausea", "vomiting", "fatigue", "bleeding gums"],
+      "severity": "high"
+    },
+    {
+      "name": "Malaria",
+      "description": "A life-threatening disease caused by parasites transmitted through mosquito bites.",
+      "symptoms": ["high fever", "chills", "sweating", "headache", "nausea", "vomiting", "body aches", "fatigue", "diarrhea", "anemia", "jaundice"],
+      "severity": "critical"
+    },
+    {
+      "name": "Heart Attack",
+      "description": "A medical emergency where blood flow to the heart is suddenly blocked.",
+      "symptoms": ["chest pain", "chest pressure", "shortness of breath", "cold sweat", "nausea", "lightheadedness", "pain in arm", "jaw pain", "fatigue"],
+      "severity": "critical"
+    },
+    {
+      "name": "Asthma",
+      "description": "A condition in which airways narrow and swell, producing extra mucus, making breathing difficult.",
+      "symptoms": ["shortness of breath", "wheezing", "cough", "chest tightness", "difficulty breathing at night", "rapid breathing"],
+      "severity": "medium"
+    },
+    {
+      "name": "Food Poisoning",
+      "description": "An illness caused by eating contaminated food. Usually not serious and resolves in a few days.",
+      "symptoms": ["nausea", "vomiting", "diarrhea", "stomach cramps", "fever", "weakness", "loss of appetite", "dehydration"],
+      "severity": "medium"
+    },
+    {
+      "name": "Thyroid Disorder",
+      "description": "Conditions affecting the thyroid gland, which controls metabolism and many body functions.",
+      "symptoms": ["fatigue", "weight changes", "sensitivity to cold", "dry skin", "constipation", "depression", "muscle weakness", "irregular heartbeat", "hair loss", "anxiety"],
+      "severity": "medium"
+    }
+  ]
+}

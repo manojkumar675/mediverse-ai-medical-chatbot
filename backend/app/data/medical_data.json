@@ -1,0 +1,102 @@
+{
+  "general_health": [
+    {
+      "question": "What are the symptoms of diabetes?",
+      "answer": "Common symptoms of diabetes include: increased thirst and frequent urination, extreme hunger, unexplained weight loss, fatigue, blurred vision, slow-healing sores, and frequent infections. Type 1 diabetes symptoms can appear suddenly, while Type 2 symptoms often develop gradually. If you experience these symptoms, please consult a healthcare provider for proper diagnosis.",
+      "suggestions": ["How to manage diabetes?", "What foods to avoid with diabetes?", "Find nearby hospitals"]
+    },
+    {
+      "question": "What is hypertension and how to manage it?",
+      "answer": "Hypertension (high blood pressure) is when blood pressure is consistently 130/80 mmHg or higher. Management includes: regular exercise (at least 150 minutes/week), reducing sodium intake to less than 2,300mg/day, maintaining a healthy weight, limiting alcohol, managing stress, taking prescribed medications, and regular monitoring. The DASH diet is highly recommended.",
+      "suggestions": ["What foods lower blood pressure?", "Symptoms of high blood pressure", "Exercise recommendations"]
+    },
+    {
+      "question": "How to prevent common cold and flu?",
+      "answer": "To prevent colds and flu: wash hands frequently with soap for at least 20 seconds, avoid touching your face, get an annual flu vaccination, maintain a healthy diet rich in vitamins C and D, exercise regularly, get adequate sleep (7-9 hours), stay hydrated, avoid close contact with sick individuals, and keep surfaces clean.",
+      "suggestions": ["Home remedies for cold", "When to see a doctor for flu", "Boost immune system naturally"]
+    },
+    {
+      "question": "What are the symptoms of COVID-19?",
+      "answer": "Common COVID-19 symptoms include: fever or chills, cough, shortness of breath, fatigue, muscle or body aches, headache, loss of taste or smell, sore throat, congestion, nausea, and diarrhea. Symptoms may appear 2-14 days after exposure. Seek emergency care if you have difficulty breathing, persistent chest pain, confusion, or bluish lips/face.",
+      "suggestions": ["COVID-19 prevention tips", "When to get tested", "Find nearby testing centers"]
+    },
+    {
+      "question": "How to improve mental health?",
+      "answer": "To improve mental health: practice regular physical exercise, maintain social connections, get quality sleep, practice mindfulness and meditation, limit screen time, seek professional help when needed, maintain a balanced diet, set realistic goals, practice gratitude, and avoid excessive alcohol or substance use. Remember, seeking help is a sign of strength.",
+      "suggestions": ["Stress management techniques", "Signs of depression", "Meditation for beginners"]
+    },
+    {
+      "question": "What is asthma and how to manage it?",
+      "answer": "Asthma is a chronic respiratory condition where airways become inflamed and narrow. Management includes: using prescribed inhalers (controller and rescue), identifying and avoiding triggers (allergens, smoke, cold air), creating an asthma action plan with your doctor, monitoring peak flow readings, getting flu vaccinations, exercising safely, and keeping rescue inhaler accessible.",
+      "suggestions": ["Asthma triggers to avoid", "Emergency asthma treatment", "Asthma in children"]
+    },
+    {
+      "question": "What are symptoms of heart attack?",
+      "answer": "Heart attack warning signs include: chest pain or discomfort (pressure, squeezing, fullness), pain spreading to shoulders, neck, jaw, or arms, shortness of breath, cold sweat, nausea, lightheadedness. Women may also experience unusual fatigue, back pain, or stomach pain. CALL EMERGENCY SERVICES IMMEDIATELY if you suspect a heart attack. Every minute matters.",
+      "suggestions": ["Heart disease prevention", "CPR basics", "Find nearest emergency room"]
+    },
+    {
+      "question": "How to maintain a healthy diet?",
+      "answer": "A healthy diet includes: plenty of fruits and vegetables (5+ servings/day), whole grains, lean proteins (fish, poultry, beans), healthy fats (olive oil, nuts, avocados), limited processed foods, reduced sugar and salt intake, adequate water (8 glasses/day), and appropriate portion sizes. Follow the plate method: half vegetables, quarter protein, quarter grains.",
+      "suggestions": ["Meal planning tips", "Foods to boost immunity", "Nutritional supplements"]
+    },
+    {
+      "question": "What are the symptoms of thyroid problems?",
+      "answer": "Hypothyroidism (underactive) symptoms: fatigue, weight gain, cold sensitivity, dry skin, constipation, depression. Hyperthyroidism (overactive) symptoms: weight loss, rapid heartbeat, anxiety, tremors, sweating, heat sensitivity, frequent bowel movements. Both conditions are diagnosed through blood tests measuring TSH and thyroid hormone levels.",
+      "suggestions": ["Thyroid diet recommendations", "Thyroid medication info", "Thyroid function tests"]
+    },
+    {
+      "question": "How to deal with headaches and migraines?",
+      "answer": "For headaches: rest in a dark, quiet room, apply cold or warm compress, stay hydrated, practice relaxation techniques, take OTC pain relievers (as directed). For migraines: identify triggers (stress, certain foods, weather changes), consider preventive medications, try the CGRP inhibitors, maintain regular sleep schedule, and consult a neurologist for frequent migraines (more than 4/month).",
+      "suggestions": ["Migraine triggers list", "Natural headache remedies", "When to see a neurologist"]
+    }
+  ],
+  "emergency": [
+    {
+      "question": "What to do in a medical emergency?",
+      "answer": "In a medical emergency: 1) Call emergency services immediately (112 in India, 911 in US), 2) Stay calm and assess the situation, 3) Perform CPR if the person isn't breathing, 4) Control any bleeding with pressure, 5) Don't move someone with a potential spinal injury, 6) Keep the person warm and comfortable, 7) Stay with them until help arrives.",
+      "suggestions": ["Learn CPR basics", "First aid for burns", "Find nearest emergency room"]
+    },
+    {
+      "question": "How to perform CPR?",
+      "answer": "Basic CPR steps: 1) Check responsiveness - tap and shout, 2) Call emergency services, 3) Place person on firm, flat surface, 4) Place heel of hand on center of chest, 5) Push hard and fast - at least 2 inches deep, 100-120 compressions/minute, 6) If trained, give 2 rescue breaths after every 30 compressions, 7) Continue until help arrives or person recovers.",
+      "suggestions": ["Find CPR training near me", "AED usage instructions", "Emergency first aid"]
+    }
+  ],
+  "medications": [
+    {
+      "question": "What is paracetamol used for?",
+      "answer": "Paracetamol (Acetaminophen/Tylenol) is used for: pain relief (headaches, toothaches, muscle pain), fever reduction, and mild arthritis pain. Dosage: Adults typically 500-1000mg every 4-6 hours, maximum 4g/day. CAUTION: Don't exceed recommended dose as it can cause liver damage. Avoid with alcohol. Not an anti-inflammatory. Always read the label.",
+      "suggestions": ["Side effects of paracetamol", "Alternatives to paracetamol", "Pain management tips"]
+    },
+    {
+      "question": "What are common antibiotics and their uses?",
+      "answer": "Common antibiotics include: Amoxicillin (ear/throat infections), Azithromycin (respiratory infections), Ciprofloxacin (urinary tract infections), Metronidazole (anaerobic infections), Doxycycline (skin infections, malaria prevention). IMPORTANT: Only take antibiotics when prescribed by a doctor. Complete the full course. Never share antibiotics. Misuse leads to antibiotic resistance.",
+      "suggestions": ["Antibiotic side effects", "When antibiotics are needed", "Antibiotic resistance awareness"]
+    }
+  ],
+  "wellness": [
+    {
+      "question": "How much exercise do I need?",
+      "answer": "WHO recommends: Adults (18-64): At least 150 minutes moderate-intensity or 75 minutes vigorous-intensity aerobic activity per week, plus muscle-strengthening activities 2+ days/week. Children (5-17): At least 60 minutes daily of moderate-to-vigorous activity. Include cardio, strength training, flexibility, and balance exercises. Start slowly and gradually increase intensity.",
+      "suggestions": ["Home workout routines", "Best exercises for beginners", "Exercise and heart health"]
+    },
+    {
+      "question": "How to improve sleep quality?",
+      "answer": "Sleep hygiene tips: maintain a consistent sleep schedule, create a dark and cool bedroom environment (65-68°F/18-20°C), avoid screens 1 hour before bed, limit caffeine after 2 PM, exercise regularly but not before bedtime, avoid large meals before sleep, practice relaxation techniques, limit daytime naps to 20-30 minutes, and consider white noise or meditation apps.",
+      "suggestions": ["Signs of sleep disorders", "Melatonin information", "Relaxation techniques for sleep"]
+    },
+    {
+      "question": "What vitamins and supplements should I take?",
+      "answer": "Essential vitamins: Vitamin D (bone health, immunity - many people are deficient), Vitamin B12 (energy, nerve function), Iron (blood health, especially for women), Omega-3 fatty acids (heart and brain health), Calcium (bone strength), Folate (cell growth, important during pregnancy). IMPORTANT: Get nutrients from food first. Consult a doctor before starting supplements.",
+      "suggestions": ["Best food sources for vitamins", "Signs of vitamin deficiency", "Supplement interactions"]
+    }
+  ],
+  "greeting": [
+    {
+      "question": "hello hi hey greetings good morning good afternoon good evening",
+      "answer": "Hello! 👋 I'm MedBot AI, your multilingual medical assistant. I can help you with health questions, symptom checking, medication information, and finding nearby hospitals. How can I help you today?",
+      "suggestions": ["Check my symptoms", "Find nearby hospitals", "Health tips", "Ask about a medication"]
+    }
+  ]
+}
